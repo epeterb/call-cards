@@ -2,6 +2,8 @@
 
 A Claude skill that turns your call prep into one screen of cue cards.
 
+**[Open the live sample board](https://claude.ai/artifact/TwdV7q52moRNp3hcsro5QW)** and click around. Press Start to watch the timer walk the call.
+
 Give Claude your notes, transcripts, the deck, the CRM record. It builds a board you keep open during the call:
 
 - **Numbered cards on one screen.** Click any card, or press its number, to read it large.
@@ -38,5 +40,7 @@ Claude asks for anything it's missing, builds the board, and publishes it as a p
 ## Who made this
 
 Built by Peter Belanger at [Syndesi](https://syndesi.io). We build AI revenue systems for growing businesses. This is one of the tools we use on our own calls.
+
+More tools we've built on Claude: [claude.ai/u/syndesi](https://claude.ai/u/syndesi)
 
 MIT License.

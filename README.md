@@ -1,6 +1,11 @@
 # Call cards
 
-A Claude skill that turns your call prep into one screen of cue cards.
+A Claude skill that turns your call prep into one screen of cue cards. This repo stays free and open source.
+
+> [!NOTE]
+> A hosted web version is now live at [https://www.callcards.app/](https://www.callcards.app/) for anyone who wants to try the interactive sample immediately or build a board without setting up Claude skills.
+>
+> It adds drag-and-drop card reordering with automatic renumbering and time slots, split-screen Focus Mode beside Zoom or Meet, Presentation Mode (hides private cards), a searchable objection bar, and beta browser-local Follow Along mic mode. Preview is free for 3 cards. Each full board is a $9 one-time unlock, with no subscription.
 
 **[Open the live sample board](https://claude.ai/artifact/TwdV7q52moRNp3hcsro5QW)** and click around. Press Start to watch the timer walk the call.
 
